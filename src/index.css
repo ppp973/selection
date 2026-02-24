@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+
+  --color-app-bg: #0A0E14;
+  --color-card-bg: #1C1F26;
+  --color-card-header: #15181E;
+  --color-app-green: #00C853;
+  --color-app-green-hover: #00E676;
+}
+
+@layer base {
+  body {
+    @apply bg-app-bg text-white font-sans antialiased;
+  }
+}
+
+@layer components {
+  .app-card {
+    @apply bg-card-bg rounded-2xl overflow-hidden border border-white/5 shadow-xl;
+  }
+  
+  .app-button-green {
+    @apply bg-app-green hover:bg-app-green-hover text-white font-bold py-3 px-6 rounded-xl transition-all duration-200 shadow-[0_4px_14px_0_rgba(0,200,83,0.39)] active:scale-95 uppercase tracking-wider;
+  }
+
+  .icon-box {
+    @apply w-10 h-10 rounded-xl flex items-center justify-center transition-all;
+  }
+
+  .icon-box-green {
+    @apply bg-app-green text-white shadow-[0_0_15px_rgba(0,200,83,0.4)];
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full;
+}

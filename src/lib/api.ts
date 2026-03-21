@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'https://selectionway.examsaathi.site';
+const BASE_URL = 'https://selectionwayapi.vipstydy.site';
 
 export const api = axios.create({
   baseURL: BASE_URL,
